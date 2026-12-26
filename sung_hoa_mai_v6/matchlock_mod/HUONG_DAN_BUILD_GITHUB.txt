@@ -1,0 +1,28 @@
+MATCHLOCK MOD (SÚNG HỎA MAI) v5 — FABRIC 1.20.1 + GECKOLIB 4
+=============================================================
+
+1. YÊU CẦU CÀI ĐẶT KHI CHƠI
+----------------------------
+- Minecraft Java Edition 1.20.1
+- Fabric Loader >= 0.15.0 (khuyên dùng 0.15.11)
+- Fabric API (1.20.1, bản 0.92.2+1.20.1 trở lên)
+- GeckoLib 4 cho Fabric 1.20.1 (>= 4.4, bản build dùng 4.4.9)
+
+2. CÁCH BUILD FILE .JAR TRÊN GITHUB ACTIONS
+--------------------------------------------
+1. Giải nén sung_hoa_mai_full-v5.zip.
+2. Đưa TOÀN BỘ tệp & thư mục BÊN TRONG matchlock_mod/ lên thư mục gốc repo GitHub
+   (nhớ giữ nguyên thư mục ẩn .github/workflows/build.yml).
+3. Push lên nhánh chính -> vào tab Actions -> chờ workflow "Build Fabric 1.20.1 Mod"
+   chạy xanh -> tải artifact matchlock_mod-fabric-1.20.1.
+
+3. ĐIỀU KHIỂN & CƠ CHẾ TRONG GAME
+----------------------------------
+- Điều kiện dùng súng: Súng nằm ở TAY CHÍNH và TAY PHỤ phải ĐỂ TRỐNG hoàn toàn.
+- Khi đang cầm súng: vô hiệu hóa đánh tay, đập block (chuột trái) và đặt/dùng block (chuột phải).
+- R            : Nạp đạn (chạy animation 5.00s; giống nỏ, chỉ tiêu tốn 1 Copper Ammo khi nạp xong).
+- Chuột phải   : Giữ để ngắm (hạ tâm đúng iron_sight, zoom x1.5, khóa rung bước chân).
+- Chuột trái   : Bắn (giữ chuột phải + chuột trái để bắn khi đang ngắm).
+- G            : Xem súng (Inspect).
+- Dưới nước    : 100% xịt đạn (misfire, không mất đạn). Trời mưa: 45% xịt đạn.
+- Đạn          : Copper Ammo (viên bi đồng tròn 16x16), ID: matchlock_mod:copper_ammo.
